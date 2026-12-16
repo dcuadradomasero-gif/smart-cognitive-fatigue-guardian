@@ -1,5 +1,5 @@
 # Smart Study and Cognitive Fatigue Guardian
-
+ 
 COM6017M Internet of Things, York St John University. Author: Daniel Cuadrado Masero.
 
 A two-node IoT system that watches the conditions of a study space and warns the student when the room is likely to cause cognitive fatigue. Node 1 reads temperature, humidity, light and sound, runs a weighted inference model on the board and switches a green or red LED. It sends each reading to Node 2 over WiFi UDP. Node 2 uploads the data to ThingSpeak, where a MATLAB visualisation plots it.
