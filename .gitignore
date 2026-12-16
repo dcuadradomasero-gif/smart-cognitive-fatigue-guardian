@@ -1,0 +1,13 @@
+# Credentials: never commit these
+arduino_secrets.h
+**/arduino_secrets.h
+
+# Build and editor files
+build/
+*.bin
+*.elf
+*.hex
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
